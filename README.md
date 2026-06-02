@@ -1,0 +1,2 @@
+# flood-pump-dispatch-minutes
+城市内涝应急排水泵站调度纪要全栈系统——前端整合雨量计与水位传感器数据，后端处理指挥中心录音，librosa机房去混响，Whisper转写调度指令，pyannote识别值班员与现场人员，OpenAI生成泵站启动序列与疏散建议，Markdown邮件发送防汛办
